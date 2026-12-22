@@ -391,7 +391,7 @@ function Reader() {
           useMouseEvents={true}
           swipeDistance={30}
           showPageCorners={true}
-          disableFlipByClick={false}
+          disableFlipByClick={true}
           onFlip={(event) => setPageIndex(event.data)}
           className="flipbook"
           style={{}}
