@@ -57,18 +57,10 @@ function Footer() {
 function Cover({ compact = false }: { compact?: boolean }) {
   return (
     <div className={`book-cover ${compact ? 'compact' : ''}`}>
-      <div className="cover-frame">
-        <div className="cover-kicker">Livre 1</div>
-        <div className="cover-mark" aria-hidden="true">
-          <span>L</span><i /><span>J</span>
-        </div>
-        <h1>La Vie<br />de John</h1>
-        <p>Une nouvelle direction</p>
-        <div className="cover-footer">
-          <span>Nigerian · French edition</span>
-          <b>LVJ</b>
-        </div>
-      </div>
+      <img
+        src="/images/la-vie-de-john-cover.png"
+        alt="Couverture de La Vie de John, Livre 1 : Une nouvelle direction"
+      />
     </div>
   )
 }
